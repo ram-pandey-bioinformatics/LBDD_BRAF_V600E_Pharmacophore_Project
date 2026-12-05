@@ -1,0 +1,17 @@
+Hit 1 - CID 156441743
+N-[3-[5-(2-aminopyrimidin-4-yl)-2-piperidin-3-yl-1,3-thiazol-4-yl]-2-fluorophenyl]-2,5-difluorobenzenesulfonamide
+
+Hit 2 - CID 154954789
+N-[3-[5-(2-aminopyrimidin-4-yl)-2-(5-methyl-2-pyridinyl)-1,3-thiazol-4-yl]-2-fluorophenyl]-2,6-difluorobenzenesulfonamide
+
+Hit 3 - CID 146869350
+N-[3-[5-(2-aminopyrimidin-4-yl)-2-(6-oxo-1H-pyridin-3-yl)-1,3-thiazol-4-yl]-2-fluorophenyl]-2,6-difluorobenzenesulfonamide
+
+Hit 4 - CID 57989782
+N-[3-[2-tert-butyl-5-(2-chloropyrimidin-4-yl)-1,3-thiazol-4-yl]-2-fluorophenyl]-2,6-difluorobenzenesulfonamide
+
+Hit 5 - CID 154954776
+N-[3-[5-[2-(dimethylamino)pyrimidin-4-yl]-2-phenyl-1,3-thiazol-4-yl]-2-fluorophenyl]-2,6-difluorobenzenesulfonamide
+
+Hit 6 - CID 156441728
+N-[3-[5-(2-aminopyrimidin-4-yl)-2-piperazin-2-yl-1,3-thiazol-4-yl]-2-fluorophenyl]-2,5-difluorobenzenesulfonamide
